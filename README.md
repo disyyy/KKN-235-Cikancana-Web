@@ -2,7 +2,7 @@
 
 Website profil kegiatan **KKN SISDAMAS 2026 Kelompok 235 UIN Sunan Gunung Djati Bandung** di Desa Cikancana, Cianjur. Isinya profil kelompok, program kerja, galeri, dan berita kegiatan selama 40 hari pengabdian.
 
-🔗 **Live:** [disyyy.github.io/KKN-235-Cikancana-Web](https://disyyy.github.io/KKN-235-Cikancana-Web/) (GitHub Pages, versi terbaru) · [kkn-cikancana-235.vercel.app](https://kkn-cikancana-235.vercel.app) (Vercel)
+🔗 **Live:** [kkn-cikancana-235.vercel.app](https://kkn-cikancana-235.vercel.app) · mirror: [disyyy.github.io/KKN-235-Cikancana-Web](https://disyyy.github.io/KKN-235-Cikancana-Web/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
@@ -28,7 +28,7 @@ Website profil kegiatan **KKN SISDAMAS 2026 Kelompok 235 UIN Sunan Gunung Djati 
 - Animasi saat scroll dengan `IntersectionObserver`
 - **SEO**: meta Open Graph, structured data (JSON-LD), `sitemap.xml`, `robots.txt`, dan verifikasi Google Search Console
 - Gambar sudah dioptimasi untuk web
-- Di-hosting di **GitHub Pages** dan **Vercel**
+- Deploy otomatis ke **Vercel** setiap push ke `main` (mirror di GitHub Pages)
 
 ## 🚀 Menjalankan Secara Lokal
 
