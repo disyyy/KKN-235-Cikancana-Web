@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kkn235-cikancana.my.id/sitemap.xml
