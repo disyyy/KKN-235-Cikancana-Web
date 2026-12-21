@@ -1831,3 +1831,68 @@ footer > .wrap > .foot-grid > div:first-child p {
 
 
 
+
+/* =====================================================================
+   SOROTAN DARI LAPANGAN (mosaic foto kegiatan di beranda)
+   ===================================================================== */
+.moments { padding: 30px 0 100px; }
+.moments-grid {
+  display: grid; gap: 14px;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 210px;
+  grid-auto-flow: dense;
+}
+.moment {
+  position: relative; overflow: hidden; display: block;
+  border-radius: var(--r-lg); border: 1px solid var(--border);
+  background: var(--surface);
+}
+.moment.tall { grid-row: span 2; }
+.moment.wide { grid-column: span 2; }
+.moment img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .8s cubic-bezier(.22,1,.36,1), filter .5s ease;
+  filter: saturate(.9);
+}
+.moment::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 45%, rgba(13,18,14,.88));
+}
+.moment:hover img { transform: scale(1.06); filter: saturate(1.05); }
+.moment-cap {
+  position: absolute; left: 20px; right: 20px; bottom: 18px; z-index: 1;
+  display: flex; flex-direction: column; gap: 3px;
+}
+.moment-cap strong { font-family: var(--display); font-weight: 500; font-size: 1.15rem; color: var(--text-1); }
+.moment-cap small { font-family: var(--mono); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-2); }
+@media (max-width: 900px) {
+  .moments-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; }
+}
+@media (max-width: 520px) {
+  .moments { padding: 10px 0 70px; }
+  .moments-grid { grid-auto-rows: 150px; gap: 10px; }
+  .moment.wide { grid-column: span 2; }
+  .moment-cap { left: 14px; bottom: 12px; }
+  .moment-cap strong { font-size: .98rem; }
+}
+
+/* Kartu "Jelajahi" dengan foto latar */
+.hl-card { min-height: 320px; background-size: cover !important; background-position: center !important; }
+.hl1 { background: linear-gradient(180deg, rgba(13,18,14,.92) 0%, rgba(30,63,36,.70) 55%, rgba(13,18,14,.35) 100%), url("../img/galeri/17agustusbakomloji/galeri5.jpeg"); }
+.hl2 { background: linear-gradient(180deg, rgba(13,18,14,.92) 0%, rgba(26,58,64,.70) 55%, rgba(13,18,14,.35) 100%), url("../img/galeri/kbm/galeri1.jpeg"); }
+.hl3 { background: linear-gradient(180deg, rgba(13,18,14,.92) 0%, rgba(58,31,15,.70) 55%, rgba(13,18,14,.35) 100%), url("../img/galeri/17agustus/galeri1.jpeg"); }
+
+/* Kartu tim: tampilkan ID card utuh, tidak terpotong */
+.avatar { aspect-ratio: 5 / 8; }
+.avatar img { object-position: center; }
+
+/* Indikator scroll menimpa statistik di layar kecil */
+@media (max-width: 700px) { .scroll-cue { display: none; } }
+
+.hl-card::after { background: none; }
+
+/* Tim: baris terakhir di tengah */
+.team-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+.team-grid .t-card { width: calc((100% - 4 * 18px) / 5); }
+@media (max-width: 900px) { .team-grid .t-card { width: calc((100% - 2 * 18px) / 3); } }
+@media (max-width: 560px) { .team-grid .t-card { width: calc((100% - 12px) / 2); } }
