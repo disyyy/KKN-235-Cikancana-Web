@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kkn235-cikancana.my.id/sitemap.xml
+Sitemap: https://kkn-cikancana-235.vercel.app/sitemap.xml
